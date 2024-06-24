@@ -7,7 +7,7 @@
 ### Features of GoblinScript:
 - **Spell-Binding Syntax**: Easy for goblins to learn, with a syntax that includes runes and glyphs.
 - **Potion-Compatible**: Integrate your code with potions to enhance functionality or create bewitching effects.
-- **Cave-Friendly IDE**: Our [[Integrated Development Environment|]] (IDE) works perfectly in the dim light of any goblin cave.
+- **Cave-Friendly IDE**: Our [[Integrated Development Environment|GoblinCave-IDE]] (IDE) works perfectly in the dim light of any goblin cave.
 
 ## GRB Code Repository
 
